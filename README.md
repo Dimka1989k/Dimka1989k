@@ -1,89 +1,88 @@
-
-<img align="right" alt="" width="400" style="border-radius:50px" src="https://e0.pxfuel.com/wallpapers/42/546/desktop-wallpaper-motivational-with-quotes-inspirational-quotes-future-quotes.jpg" />
- <h1 align="center">Hi, there 👋</h1>
-
+<h1 align="center">Hi there 👋 I'm Dmytro Kyselov</h1>
+ 
+<h3 align="center">Frontend Engineer · iGaming · React · Next.js · TypeScript</h3>
+ 
+<p align="center">
+  <a href="https://www.linkedin.com/in/kyselyovdmitry/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/Dimon1989k"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <img src="https://img.shields.io/badge/Location-Kropyvnytskyi,_Ukraine-FFD500?style=for-the-badge&logo=googlemaps&logoColor=black" alt="Location" />
+  <img src="https://img.shields.io/badge/Experience-4+_years-2EA44F?style=for-the-badge" alt="Experience" />
+</p>
+ 
+---
+ 
 ## 🚀 About Me
-
-<h3>🎓 I am Dmytriy Kyselov, a Front End Web Developer (specializing in React Applications)</h2>
-
-👨‍💻 I am really enthusiastic about learning new technology. Currently developing my skills **TypeScript**.
-
-🎸 Outside the world of tech too, I enjoy pushing myself to develop new skills. Outside the world of tech too, I enjoy pushing myself to develop new skills. My hobbies range from **guitar** and **caraoke** to some like **swimming**.
-
-
-
-## ☎️ My Contacts
-
-<div align="left">
-  <a href="https://t.me/Dimon1989k" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=229ED9&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="telegram logo" />
-  </a>
-  
-  <a href="https://www.linkedin.com/in/kyselyovdmitry/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-   
-  <a href="https://www.instagram.com/kiselyov_dmytriy/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=F56040&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-    
-  <a href="https://www.facebook.com/profile.php?id=100018194863274" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=4267B2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-</div>
-
-
-## 🛠️ My Skils
-<div align="left"> 
-   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-    <a href="https://sass-lang.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/>
-  </a>
-    <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a>  
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer">
-    <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/>
-  </a>  
-  <a href="https://redux.js.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>
-  </a>  
-   <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-      <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-  </a>  
-    <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>    
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-  </a>
-  
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-    <a href="https://vuejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Vue.js_Logo_2.svg/768px-Vue.js_Logo_2.svg.png" alt="typescript" width="40" height="40"/>
-  </a>
-    <a href="https://webpack.js.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/>
-  </a>
-    <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-  </a>  
-</div>
-
-## 📈 Statistics
-
-  <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dimka1989k&show_icons=true&theme=transparent&hide_border=true&locale=en" alt="dimon" height="165" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=dimka1989k&show_icons=true&theme=transparent&hide_border=true&" alt="dimon" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dimka1989k&show_icons=true&theme=transparent&hide_border=true&locale=en&layout=compact" alt="dimon" height="165" />
-</div>
+ 
+Front-End Engineer with **4+ years of commercial experience**. I turn product ideas into fast, reliable web applications that are easy to scale and pleasant to use.
+ 
+Most of my work happens in the **React** and **Next.js** ecosystem: app architecture, complex user flows, design systems, state management, performance and accessibility. I like owning a feature from the first discussion all the way to production.
+ 
+- 🎰 Currently working as a **Frontend Engineer at Evoverse** (iGaming)
+- 🎮 Currently exploring **Pixi.js**: 2D rendering and interactive graphics for animated, game-like interfaces
+- 🤖 Using **AI-assisted development** in my daily workflow (Claude Code certified)
+- 🌍 Languages: English (B1, improving) · Ukrainian · Russian
+ 
+## 💡 What I Bring to a Team
+ 
+- 🧱 Front-end architecture that stays clean and modular as the product grows
+- ⚛️ Solid hands-on work with React, Next.js and TypeScript
+- 🔌 Smooth client-side API integration with REST
+- ⚡ Strong focus on performance: lighter bundles, smart caching, efficient rendering
+- 🎨 Pixel-accurate implementation of Figma designs
+- 🤝 Close collaboration with founders, PMs, designers and back-end developers
+ 
+## 🏆 Highlights
+ 
+- ✅ Delivered key product features end to end
+- 📉 Cut page load times by **25–40%** through optimisation and refactoring
+- 🛡️ Made apps more stable with a structured front-end error-handling layer
+- 📅 Shipped on schedule as part of cross-functional teams
+ 
+## 🛠️ Tech Stack
+ 
+**Core**
+ 
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,html,css,sass,tailwind" alt="Core stack" />
+</p>
+ 
+**State, data & graphics**
+ 
+<p>
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" alt="Zustand" />
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST" />
+  <img src="https://img.shields.io/badge/Pixi.js-E91E63?style=for-the-badge&logo=pixiv&logoColor=white" alt="Pixi.js" />
+  <img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" alt="Material UI" />
+</p>
+ 
+**Tools & testing**
+ 
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,jest,vite,webpack,figma,postman,nodejs" alt="Tools" />
+</p>
+ 
+## 💼 Experience
+ 
+| Role | Company | Period |
+|------|---------|--------|
+| Frontend Engineer | **Evoverse** | Jul 2025 – present |
+| Frontend Engineer | **Onix-Systems** | Apr 2023 – Jun 2025 |
+| Frontend Engineer (Internship) | **EPAM Systems** | Feb 2023 – Apr 2023 |
+ 
+## 📈 GitHub Stats
+ 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dimka1989k&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Dimka1989k&layout=compact&theme=transparent&hide_border=true" alt="Top languages" height="165" />
+</p>
+ 
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Dimka1989k&theme=transparent&hide_border=true" alt="GitHub streak" />
+</p>
+ 
+---
+ 
+<p align="center">⭐ Open to new opportunities — feel free to reach out on <a href="https://www.linkedin.com/in/kyselyovdmitry/">LinkedIn</a>!</p>
+ 
