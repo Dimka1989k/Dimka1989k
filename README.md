@@ -30,14 +30,7 @@ Most of my work happens in the **React** and **Next.js** ecosystem: app architec
 - ⚡ Strong focus on performance: lighter bundles, smart caching, efficient rendering
 - 🎨 Pixel-accurate implementation of Figma designs
 - 🤝 Close collaboration with founders, PMs, designers and back-end developers
- 
-## 🏆 Highlights
- 
-- ✅ Delivered key product features end to end
-- 📉 Cut page load times by **25–40%** through optimisation and refactoring
-- 🛡️ Made apps more stable with a structured front-end error-handling layer
-- 📅 Shipped on schedule as part of cross-functional teams
- 
+  
 ## 🛠️ Tech Stack
  
 **Core**
