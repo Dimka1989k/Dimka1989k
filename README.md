@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/kyselyovdmitry/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://t.me/Dimon1989k"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <img src="https://img.shields.io/badge/Location-Kropyvnytskyi,_Ukraine-FFD500?style=for-the-badge&logo=googlemaps&logoColor=black" alt="Location" />
+  <img src="https://img.shields.io/badge/Ukraine-FFD500?style=for-the-badge&logo=googlemaps&logoColor=black" alt="Location" />
   <img src="https://img.shields.io/badge/Experience-4+_years-2EA44F?style=for-the-badge" alt="Experience" />
 </p>
  
